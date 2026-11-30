@@ -1,0 +1,1 @@
+Reserved for future TLS/reverse-proxy deployment configuration. Phase 1 uses Nginx inside the frontend container to serve the UI and proxy `/api` to FastAPI.
